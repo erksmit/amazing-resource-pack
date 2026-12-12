@@ -1,6 +1,7 @@
 {
     "pack": {
-      "pack_format": 13,
-      "description": "erksmit's pro resource pack"
+        "description": "erksmit's pro resource pack",
+        "min_format": 104,
+        "max_format": 104
     }
-  }
+}
