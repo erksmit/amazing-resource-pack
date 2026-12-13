@@ -1,0 +1,40 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "block/stone_hoe"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -90, 55],
+			"translation": [0, 4, 0.5],
+			"scale": [0, 0, 0]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -90, 55],
+			"translation": [0, 4, 0.5],
+			"scale": [0, 0, 0]
+		},
+		"firstperson_righthand": {
+			"rotation": [-13, 103, 28],
+			"translation": [-0.25, 8.25, -0.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-15, -73, -33],
+			"translation": [1, 7.25, -2.25]
+		},
+		"head": {
+			"rotation": [0, -90, 55],
+			"translation": [0, 4, 0.5],
+			"scale": [0, 0, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "diamond_pickaxe",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": []
+		}
+	]
+}
