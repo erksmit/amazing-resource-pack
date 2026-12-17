@@ -1,0 +1,23 @@
+# Publishes a GitHub release with three zips:
+#   <pack-name>-26.4.zip    — the unchanged pack (current version)
+#   <pack-name>-1.19.2.zip  — backport for 1.19.2
+#   <pack-name>-1.20.1.zip  — backport for 1.20.1
+name: Release packs
+
+on:
+  push:
+    tags:
+      - 'v*'            # pushing v1.0.0 publishes release 'backport-v1.0.0'
+  workflow_dispatch:    # manual runs publish too, tagged 'backport-<branch>-run<N>'
+
+permissions:
+  contents: write       # needed to create the release tag and assets in this repo
+
+jobs:
+  release:
+    uses: erksmit/Resourcepack-backporter/.github/workflows/backport-pack.yml@main
+    with:
+      targets: 1.19.2,1.20.1   # backport versions
+      include-original: true   # also publish the unchanged pack
+      original-version: '26.4' # label for the unchanged zip
+      create-release: true
